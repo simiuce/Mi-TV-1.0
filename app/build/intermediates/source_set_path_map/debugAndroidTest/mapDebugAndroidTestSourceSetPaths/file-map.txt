@@ -1,4 +1,0 @@
-com.mitv.app.test.app-androidTest-0 C:\Users\Kaleb Ulloa\Downloads\iptv player\MiTV\app\build\generated\res\resValues\androidTest\debug
-com.mitv.app.test.app-mergeDebugAndroidTestResources-1 C:\Users\Kaleb Ulloa\Downloads\iptv player\MiTV\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
-com.mitv.app.test.app-mergeDebugAndroidTestResources-2 C:\Users\Kaleb Ulloa\Downloads\iptv player\MiTV\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
-com.mitv.app.test.app-debugAndroidTest-3 C:\Users\Kaleb Ulloa\Downloads\iptv player\MiTV\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

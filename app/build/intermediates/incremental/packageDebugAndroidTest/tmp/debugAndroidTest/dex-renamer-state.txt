@@ -1,4 +1,0 @@
-#Thu Dec 31 15:29:42 CST 2026
-base.0=C\:\\Users\\Kaleb Ulloa\\Downloads\\iptv player\\MiTV\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
-path.0=0/classes.dex
-renamed.0=classes.dex
