@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.mitv.app-debug-13:/drawable_banner.xml.flat",
+        "source": "com.mitv.app-main-15:/drawable/banner.xml"
+    }
+]
